@@ -1,6 +1,6 @@
 # Rojas Ángel Darío 6ºJ
 
-#Aplicación de gestión de empleados.
+# Aplicación de gestión de empleados.
 
 <img width="252" height="447" alt="image" src="https://github.com/user-attachments/assets/55e45d5f-fe45-43da-8316-2462cf3dd8fe" />
 
